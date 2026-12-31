@@ -109,6 +109,14 @@ Para instalar en un dispositivo físico mediante ADB:
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
+### Subir y publicar el APK rápido (sin crear keystore)
+
+El repositorio incluye el flujo automático [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml):
+
+1. Sube este proyecto a tu repositorio de GitHub.
+2. En GitHub, ve a **Actions → Build & Publish APK (Sin Keystore) → Run workflow** (o crea un tag como `v1.0.0`).
+3. El flujo genera una clave de depuración temporal solo durante la compilación (no tienes que crear ni guardar ninguna keystore), compila el APK y lo sube automáticamente como **Artifact** (`WhatLocal-APK`) y en **Releases** listo para descargar e instalar.
+
 ---
 
 ## Protocolo local (Windows / Linux)
