@@ -1,0 +1,6 @@
+{
+  "name": "WhatLocal",
+  "description": "Mensajería privada local sin Internet con chats, grupos, archivos, llamadas y videollamadas cifradas entre dispositivos cercanos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">WhatLocal</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Llamadas</string>
+    <string name="nav_contacts">Contactos</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="status_offline_only">100% Local · Sin Internet</string>
+    <string name="action_connect">Conectar</string>
+    <string name="action_new_group">Nuevo grupo</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_accept">Aceptar</string>
+    <string name="action_reject">Rechazar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_reply">Responder</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_send">Enviar</string>
+    <string name="empty_chats_title">Sin conversaciones todavía</string>
+    <string name="empty_chats_subtitle">Conecta un dispositivo cercano por detección automática, código QR, código temporal o IP local para empezar a chatear sin Internet.</string>
+    <string name="empty_calls_title">Sin llamadas recientes</string>
+    <string name="empty_calls_subtitle">Inicia una llamada de voz o videollamada local desde cualquier conversación o contacto emparejado.</string>
+    <string name="empty_contacts_title">Sin contactos emparejados</string>
+    <string name="empty_contacts_subtitle">Empareja dispositivos cercanos para guardarlos aquí sin necesidad de número de teléfono.</string>
+    <string name="apk_warning_title">Advertencia de seguridad (APK)</string>
+    <string name="apk_warning_body">Este archivo APK no se instalará automáticamente. Verifica que confías en el remitente y comprueba su huella SHA-256 antes de abrir su ubicación.</string>
+    <string name="notification_channel_messages">Mensajes locales</string>
+    <string name="notification_channel_calls">Llamadas locales</string>
+    <string name="notification_channel_files">Transferencias de archivos</string>
+</resources>
